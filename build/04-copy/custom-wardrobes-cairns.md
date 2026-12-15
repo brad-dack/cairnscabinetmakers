@@ -1,6 +1,6 @@
 # Custom wardrobes: /custom-wardrobes-cairns
 
-Status: APPROVED | v1, Brad, 16 November 2026
+Status: APPROVED | v1.1, Brad, 15 December 2026 ("do 2-10"). v1, Brad, 16 November 2026
 
 ## Head
 
@@ -21,7 +21,7 @@ The choices behind a built-in wardrobe, and what to tell a Cairns cabinet maker 
 
 Hero image: `images/custom-wardrobes-cairns.jpg`, T23 and T24, alt text at T24.
 
-1. `lead`: A custom wardrobe is built for one wall in one room, which is why two quotes for "a built-in robe" can describe quite different pieces of work. Before asking for prices, it helps to settle four things: the type of wardrobe, the doors, the layout inside, and how the space will be measured.
+1. `lead`: A custom or built-in wardrobe in Cairns is built for one wall in one room, which is why two quotes for "a built-in robe" can describe quite different pieces of work. Before asking for prices, it helps to settle four things: the type of wardrobe, the doors, the layout inside, and how the space will be measured.
 
 2. `h2`: Built-in, walk-in or a new fit-out
 
@@ -29,7 +29,7 @@ Hero image: `images/custom-wardrobes-cairns.jpg`, T23 and T24, alt text at T24.
 
 4. `p`: If the bedroom already has a robe recess, say in your enquiry whether you want it rebuilt, refitted inside, or left alone with the new wardrobe on another wall.
 
-5. `h2`: Hinged or sliding doors
+5. `h2`: Wardrobe doors: hinged or sliding
 
 6. `p`: Hinged doors open the whole width of the wardrobe at once, but need clear floor in front of them to swing. Sliding doors take no floor space when open, run on a top or bottom track, and only ever show part of the inside at one time. Sliding panels can be timber-look, painted or mirrored.
 
@@ -103,7 +103,7 @@ Hero image: `images/custom-wardrobes-cairns.jpg`, T23 and T24, alt text at T24.
 
 27. `faqs`:
     - Q: How much does a built-in wardrobe cost in Cairns? A: This page does not give a figure, because there is no Cairns source for one. The price turns on the width, the doors, how much is inside and what it is made of, and a cabinet maker can price it once they have measured.
-    - Q: Can you just replace the doors on my existing wardrobe? A: Often, if the shell is sound and the opening is a standard shape. Say so in your enquiry, with a photo if you can, and the cabinet maker can tell you whether doors alone will do.
+    - Q: Can I keep my wardrobe and replace just the doors? A: Often, if the shell is sound and the opening is a standard shape. Say so in your enquiry, with a photo if you can, and the cabinet maker can tell you whether doors alone will do.
     - Q: Is a sliding door or a hinged door better? A: Neither in every room. Sliding doors suit tight spaces in front of the wardrobe; hinged doors show everything at once. The space in front of the wardrobe usually decides it.
     - Q: Do I need to empty the room for the measure? A: No. The cabinet maker needs to reach the wall, the floor and the ceiling where the wardrobe will go, so clearing that strip is enough.
 
@@ -119,6 +119,7 @@ In-copy links out, as the plan's link graph sets them: "kitchen renovations in C
 
 ## Changes from plan
 
+- v1.1, Brad, 15 December 2026 ("do 2-10", fix table for the 15 December 2026 SEO audit), rows 2 and 6: the FAQ "Can you just replace the doors on my existing wardrobe?" becomes "Can I keep my wardrobe and replace just the doors?", because "you" read as if the site does the work. The lead now opens "A custom or built-in wardrobe in Cairns", and the H2 "Hinged or sliding doors" becomes "Wardrobe doors: hinged or sliding", for "built in wardrobes cairns" (position 18.2), "cairns custom wardrobes" (20.2) and "cairns wardrobe doors" (34.3). No head change.
 - None to the Head: title, meta and H1 match `build/03-plan.md`.
 - The plan's Template fit cell asked whether the engine has a table block. It does: `bake.js` renders `table` with `headers` and `rows` (line 526). The plan cell is updated to say so.
 - The plan's one-page-per-search map gives this page "walk-in wardrobes"; walk in wardrobe cairns has no measurable search, so it is a sentence in block 3, not a section.

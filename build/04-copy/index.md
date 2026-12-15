@@ -1,6 +1,6 @@
 # Home: /
 
-Status: APPROVED | v1.4, Brad, 21 November 2026 ("Do rows 2-9"). v1.3 17 November 2026. v1.2 16 November 2026. v1.1 approved 13 October 2026, v1 the same day
+Status: APPROVED | v1.5, Brad, 15 December 2026 ("do 2-10"). v1.4, Brad, 21 November 2026 ("Do rows 2-9"). v1.3 17 November 2026. v1.2 16 November 2026. v1.1 approved 13 October 2026, v1 the same day
 
 ## Head
 
@@ -35,7 +35,9 @@ Hero image: `images/home-hero-kitchen.jpg`, T23 and T24. Alt text is written at 
 
 8. `p`: Describe the room and what is not working. A cabinet maker can say whether it is a kitchen job, a joinery job, or something smaller, and the form below takes as much or as little detail as you have.
 
-9. `h2`: What we can get quoted
+9. `h2`: Cabinet maker services in Cairns
+
+9a. `p`: Cabinet makers make and fit cabinets and joinery for most rooms in a house. These are the jobs we take enquiries for:
 
 10. `p`: **Kitchens.** New cabinets, a full renovation, or replacing doors and benchtops. More on [kitchen renovations in Cairns](kitchen-renovations-cairns.html).
 
@@ -79,7 +81,7 @@ Hero image: `images/home-hero-kitchen.jpg`, T23 and T24. Alt text is written at 
 
 25. `faqs`:
     - Q: Does the cabinet maker need a licence? A: In Queensland, building work valued over $3,300 needs a QBCC licence. Ask for the licence number before you agree to anything, and check it with the QBCC. The details are on the [kitchen renovations](kitchen-renovations-cairns.html) page.
-    - Q: What is the difference between a cabinet maker and a carpenter? A: A cabinet maker makes and fits cabinets and joinery such as kitchens, wardrobes and laundries. The QBCC has a Cabinet making licence class covering installing, refurbishing, restoring or repairing kitchen, bathroom, laundry and other fitted cabinets on site. Ask for the licence number before you agree to anything.
+    - Q: What is the difference between a cabinet maker and a carpenter? A: A carpenter works on the structure and fit-out of a building: the QBCC's Carpentry licence class covers work such as wall and roof framing, floors, stairs, doors and windows, linings and cladding. A cabinet maker makes and fits cabinets and joinery such as kitchens, wardrobes and laundries, and the QBCC has a separate Cabinet making licence class covering installing, refurbishing, restoring or repairing kitchen, bathroom, laundry and other fitted cabinets on site. Ask for the licence number before you agree to anything.
     - Q: Do you publish prices? A: No. What a job costs depends on the size of the room, the layout, the materials and the benchtop, so a figure here would not be your figure. The cabinet maker prices it after seeing the room.
     - Q: What happens when I send an enquiry? A: Your details go to a local cabinet maker who can quote the job, and they contact you directly. The cabinet maker pays for the enquiry and you do not. The [About page](about.html) has the full account.
 
@@ -93,6 +95,7 @@ Collection notice above the form is `contact.reassurance`, held in `build/02-con
 
 ## Changes from plan
 
+- v1.5, Brad, 15 December 2026 ("do 2-10", fix table for the 15 December 2026 SEO audit), rows 4 and 5: the H2 "What we can get quoted" becomes "Cabinet maker services in Cairns", with new block 9a introducing the list, for "cabinet maker services" (DataForSEO #24) and the People also ask question "What is a cabinet maker?". The carpenter FAQ now answers the carpenter half of its question from the QBCC Carpentry licence class (claim register row 10). No head change.
 - v1.4, Brad, 21 November 2026 (fix table for the 20 November 2026 SEO audit, rows 3 and 6): the flat-pack FAQ is removed, because the kitchens page owns flat-pack and Search Console showed Home and the kitchens page splitting "kitchen renovations cairns". "Removal of the old kitchen" becomes "removal of what is there now", so the quote list is not kitchen-only. Block 11 links to the wardrobes page as "custom wardrobes in Cairns". This file also now records the carpenter FAQ, which commit 4c9b610 (30 October 2026) put in `config.js` without adding it here. No head change.
 - v1.3, Brad, 17 November 2026: Three sentences Perth Tiling Specialists had first (13 September 2026, against Cairns 13 October) reworded with the same meaning, so every sentence is written for this site (R15) : the Small jobs block, the line before the what-to-include list, and the first sentence after it. No figure, claim or head change.
 - H1 and hero sub-headline changed by Brad on 13 October 2026, after v1 was approved. H1 was "Find a Cabinet Maker in Cairns for Kitchens, Wardrobes and Joinery", now "Cabinet Makers in Cairns for Kitchens, Wardrobes and Joinery" (plural, so it reads as a directory and not as a claim that we do the work). Sub-headline was "...we pass your enquiry to a local cabinet maker who can quote the job.", now "...we pass it to a cabinet maker who can quote the job." (present tense kept, R11). The plan's Head table is updated and re-signed to match.

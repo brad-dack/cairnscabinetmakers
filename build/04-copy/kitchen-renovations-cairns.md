@@ -1,6 +1,6 @@
 # Kitchen renovations: /kitchen-renovations-cairns
 
-Status: APPROVED | v1.3, Brad, 21 November 2026 ("Do rows 2-9"). v1.2 17 November 2026. v1.1 16 November 2026. v1 approved 13 October 2026
+Status: APPROVED | v1.4, Brad, 15 December 2026 ("do 2-10"). v1.3, Brad, 21 November 2026 ("Do rows 2-9"). v1.2 17 November 2026. v1.1 16 November 2026. v1 approved 13 October 2026
 
 ## Head
 
@@ -104,12 +104,15 @@ Hero image: `images/kitchen-renovations-cairns.jpg`, T23 and T24, alt text at T2
 
 30. `p`: Tell us the room, roughly how big it is, and what you want done. We will pass it to a local cabinet maker who can quote it.
 
-30a. `p`: Looking for wardrobes? See [built-in wardrobes in Cairns](custom-wardrobes-cairns.html). For a laundry or other joinery, see [cabinet makers in Cairns](index.html).
+30a. `p`: Kitchen enquiries are taken from across Cairns and the surrounding area, Smithfield, Atherton and Innisfail included.
+
+30b. `p`: Looking for wardrobes? See [built-in wardrobes in Cairns](custom-wardrobes-cairns.html). For a laundry or other joinery, see [cabinet makers in Cairns](index.html).
 
 31. `form`: `heading` Get a kitchen quote; `presetService` Kitchen Renovations. The collection notice is `contact.reassurance`.
 
 ## Changes from plan
 
+- v1.4, Brad, 15 December 2026 ("do 2-10", fix table for the 15 December 2026 SEO audit), rows 8 and 9: new block 30a names the service area (Smithfield, Atherton and Innisfail, as in `business.serviceArea`) in the page body, for "kitchen renovations atherton" (13 impressions at positions 27 to 45, Atherton only in the footer before). The old block 30a is now 30b; references to 30a in the entries below mean that block. Row 9: a search for a Queensland kitchen cost or timeline source on 15 December 2026 found none (plan, Cost figures), so claim rows 5 and 6 stay dropped and no cost copy changes. No head change.
 - v1.3, Brad, 21 November 2026 (fix table for the 20 November 2026 SEO audit, rows 5, 7, 8 and 9): new title and meta, re-signed in the plan's Head table the same day (the old meta promised "how cabinets cope with tropical humidity", which the page answers only as questions). New "Keeping a kitchen renovation within budget" section, with no figure (claim row 6 stays dropped). The doors-only FAQ is removed because "Refresh, renovate or replace" covers it. Block 30a now sends wardrobe readers to the wardrobes page. This file also now records the lead sentence, the flat-pack H2, the refresh section, the longer cost FAQ and block 30a's earlier version, which commit 4c9b610 (30 October 2026) put in `config.js` without adding them here.
 - v1.2, Brad, 17 November 2026: the sentence pair after the what-to-include list, shared word for word with Home and with Perth Tiling Specialists (which had it first), reworded with the same meaning (R15). No figure, claim or head change.
 - The plan's cannibalisation map gives this page "what holds up in tropical humidity" and "how a kitchen job runs and how long it takes (each only once sourced)". Neither was sourced at T20 (rows 3 and 5), so the humidity section is questions to ask, with no standard, no board class and no performance claim, and the page has no sequence of stages and no durations.

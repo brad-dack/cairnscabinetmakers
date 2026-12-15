@@ -1,6 +1,6 @@
 # About: /about
 
-Status: APPROVED | v1, Brad, 13 October 2026
+Status: APPROVED | v1.1, Brad, 15 December 2026 ("do 2-10"). v1, Brad, 13 October 2026
 
 ## Head
 
@@ -19,7 +19,7 @@ Status: APPROVED | v1, Brad, 13 October 2026
 
 3. `h2`: What this site does
 
-4. `p`: This is a referral site. You tell us about a kitchen, wardrobe or joinery job, and we pass your enquiry to a local cabinet maker who can quote it. The cabinet maker then contacts you directly.
+4. `p`: This is a referral site. You tell us about a job such as a [kitchen renovation](kitchen-renovations-cairns.html), a [built-in wardrobe](custom-wardrobes-cairns.html) or other joinery, and we pass your enquiry to a local cabinet maker who can quote it. The cabinet maker then contacts you directly.
 
 5. `h2`: What we do not do
 
@@ -55,6 +55,7 @@ Status: APPROVED | v1, Brad, 13 October 2026
 
 ## Changes from plan
 
+- v1.1, Brad, 15 December 2026 ("do 2-10", fix table for the 15 December 2026 SEO audit), row 7: block 4 links to the kitchens page as "kitchen renovation" and to the wardrobes page as "built-in wardrobe", so About links to both service pages from its body, not only the nav. Same meaning. No head change.
 - Titles, meta and H1 match `build/03-plan.md`.
 
 ## T25 transcription notes

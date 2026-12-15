@@ -206,7 +206,11 @@ window.SITE_CONFIG = {
         },
         {
           "type": "h2",
-          "text": "What we can get quoted"
+          "text": "Cabinet maker services in Cairns"
+        },
+        {
+          "type": "p",
+          "text": "Cabinet makers make and fit cabinets and joinery for most rooms in a house. These are the jobs we take enquiries for:"
         },
         {
           "type": "p",
@@ -289,7 +293,7 @@ window.SITE_CONFIG = {
             },
             {
               "q": "What is the difference between a cabinet maker and a carpenter?",
-              "a": "A cabinet maker makes and fits cabinets and joinery such as kitchens, wardrobes and laundries. The QBCC has a Cabinet making licence class covering installing, refurbishing, restoring or repairing kitchen, bathroom, laundry and other fitted cabinets on site. Ask for the licence number before you agree to anything."
+              "a": "A carpenter works on the structure and fit-out of a building: the QBCC's Carpentry licence class covers work such as wall and roof framing, floors, stairs, doors and windows, linings and cladding. A cabinet maker makes and fits cabinets and joinery such as kitchens, wardrobes and laundries, and the QBCC has a separate Cabinet making licence class covering installing, refurbishing, restoring or repairing kitchen, bathroom, laundry and other fitted cabinets on site. Ask for the licence number before you agree to anything."
             },
             {
               "q": "Do you publish prices?",
@@ -339,7 +343,7 @@ window.SITE_CONFIG = {
         },
         {
           "type": "p",
-          "text": "This is a referral site. You tell us about a kitchen, wardrobe or joinery job, and we pass your enquiry to a local cabinet maker who can quote it. The cabinet maker then contacts you directly."
+          "text": "This is a referral site. You tell us about a job such as a [kitchen renovation](kitchen-renovations-cairns.html), a [built-in wardrobe](custom-wardrobes-cairns.html) or other joinery, and we pass your enquiry to a local cabinet maker who can quote it. The cabinet maker then contacts you directly."
         },
         {
           "type": "h2",
@@ -783,6 +787,10 @@ window.SITE_CONFIG = {
         },
         {
           "type": "p",
+          "text": "Kitchen enquiries are taken from across Cairns and the surrounding area, Smithfield, Atherton and Innisfail included."
+        },
+        {
+          "type": "p",
           "text": "Looking for wardrobes? See [built-in wardrobes in Cairns](custom-wardrobes-cairns.html). For a laundry or other joinery, see [cabinet makers in Cairns](index.html)."
         },
         {
@@ -825,7 +833,7 @@ window.SITE_CONFIG = {
       blocks: [
         {
           "type": "lead",
-          "text": "A custom wardrobe is built for one wall in one room, which is why two quotes for \"a built-in robe\" can describe quite different pieces of work. Before asking for prices, it helps to settle four things: the type of wardrobe, the doors, the layout inside, and how the space will be measured."
+          "text": "A custom or built-in wardrobe in Cairns is built for one wall in one room, which is why two quotes for \"a built-in robe\" can describe quite different pieces of work. Before asking for prices, it helps to settle four things: the type of wardrobe, the doors, the layout inside, and how the space will be measured."
         },
         {
           "type": "h2",
@@ -841,7 +849,7 @@ window.SITE_CONFIG = {
         },
         {
           "type": "h2",
-          "text": "Hinged or sliding doors"
+          "text": "Wardrobe doors: hinged or sliding"
         },
         {
           "type": "p",
@@ -1052,7 +1060,7 @@ window.SITE_CONFIG = {
               "a": "This page does not give a figure, because there is no Cairns source for one. The price turns on the width, the doors, how much is inside and what it is made of, and a cabinet maker can price it once they have measured."
             },
             {
-              "q": "Can you just replace the doors on my existing wardrobe?",
+              "q": "Can I keep my wardrobe and replace just the doors?",
               "a": "Often, if the shell is sound and the opening is a standard shape. Say so in your enquiry, with a photo if you can, and the cabinet maker can tell you whether doors alone will do."
             },
             {
@@ -1135,7 +1143,7 @@ window.SITE_CONFIG = {
        this site does not quote. */
     ctaBandAction: "send an enquiry online",
     /* Job-type picker options. `services` lists pages, not jobs, so the
-       picker reads these (the headings of Home's "What we can get quoted"). */
+       picker reads these (the bold labels under Home's "Cabinet maker services in Cairns"). */
     jobTypes: [
       "Kitchens",
       "Wardrobes and built-in storage",

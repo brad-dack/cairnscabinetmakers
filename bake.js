@@ -1048,10 +1048,34 @@ const cnameContent = () => hostOf(cfg.domain) + "\n";
 const robotsContent = () => "User-agent: *\nAllow: /\n\nSitemap: " +
   cfg.domain + "/sitemap.xml\n";
 
+/* <lastmod> is the date a page's baked HTML last really changed, not the
+   build date: the date of the last commit that touched the file, or today
+   when the freshly baked file differs from what is committed (it will land
+   in the next commit). A re-bake that changes nothing keeps the old date.
+   Without git, or for a file git has never seen, it is today. Call this
+   only after the pages have been written to disk. */
+function lastmodFor(file) {
+  const today = () => {
+    const d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") +
+      "-" + String(d.getDate()).padStart(2, "0");
+  };
+  const git = args => require("child_process")
+    .execFileSync("git", args, { cwd: __dirname, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })
+    .trim();
+  try {
+    if (git(["status", "--porcelain", "--", file])) return today();
+    return git(["log", "-1", "--format=%cs", "--", file]) || today();
+  } catch (e) {
+    return today();
+  }
+}
+
 const sitemapContent = pageNames =>
   '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  pageNames.map(f => "  <url><loc>" + canonicalFor(f) + "</loc></url>").join("\n") +
+  pageNames.map(f => "  <url><loc>" + canonicalFor(f) + "</loc><lastmod>" +
+    lastmodFor(f) + "</lastmod></url>").join("\n") +
   "\n</urlset>\n";
 
 /* Self-contained on purpose: GitHub Pages serves 404.html for ANY missing

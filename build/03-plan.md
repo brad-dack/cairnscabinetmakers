@@ -339,6 +339,7 @@ claim column carries the narrowed wording, which is all the copy may say.
 | 7 | Every page carries the unlicensed-advertiser value statement: "Cairns Cabinet Makers cannot perform building work valued in excess of $3,300. For work above that value, discuss it with the cabinet maker who quotes your job." The first sentence follows the QBCC's own example wording | all pages | the QBCC's advertising guidance (the legal question of whether it is required stays with a solicitor) | sourced | the QBCC advertising page says unlicensed advertisers must state the value of work they can do, with the example "Cannot perform building work valued in excess of $3,300". It does not say whether a pre-rental referral site is such an advertiser, which is the legal question | QBCC advertising page last reviewed 30 August 2021, last published 30 June 2025 | https://www.qbcc.qld.gov.au/running-your-business/advertising | 13 October 2026 |
 | 8 | Cairns Aero's long-term monthly averages for 9am and 3pm relative humidity, rainfall and rain days, as the Bureau of Meteorology publishes them, with the station, the period of record and the date read | wardrobes | Bureau of Meteorology climate statistics | sourced | Bureau of Meteorology, Climate statistics for Australian locations, Cairns Aero 031011 | product IDCJCM0027 prepared 14 November 2026; humidity 1942-2010, rainfall 1942-2026 | https://www.bom.gov.au/climate/averages/tables/cw_031011.shtml | 16 November 2026 |
 | 9 | None. No claim that Cairns humidity causes mould, swelling or damage in wardrobes, and no ventilation or material advice presented as a rule or standard. The page may suggest questions to ask a cabinet maker | wardrobes, kitchens | Queensland Health, a standards body or a manufacturer's technical data | dropped | not searched for on 16 November 2026; re-open with a primary source before any such sentence is drafted | n/a | n/a | 16 November 2026 |
+| 10 | A carpenter works on the structure and fit-out of a building: the QBCC's Carpentry licence class covers work such as wall and roof framing, floors, stairs, doors and windows, linings and cladding. Paraphrased from the class's scope list; no claim about what a carpenter may or may not do beyond it | Home (carpenter FAQ) | the QBCC's own licence class page | sourced | QBCC, "Carpentry" licence class page. Read 15 December 2026 through two separate reads (a search summary and a page fetch summary) that agreed on the scope list; the full page was not read verbatim, so re-read it at the 13 April 2027 QBCC review | last reviewed and published 30 August 2021 | https://www.qbcc.qld.gov.au/licences/apply-licence/available-licences/other-trade/carpentry | 15 December 2026 |
 
 ## Dropped claims
 
@@ -349,7 +350,7 @@ not just from this table.
 |---|---|
 | Any standard, board class or climate-specific claim about cabinet materials in the tropics (register row 3) | No primary source could be read. The practical advice to ask about board grade and sealed edges stays |
 | Any kitchen renovation duration or stage timeline (row 5) | Only builder and cost-guide sources, one of them for New Zealand |
-| Any Cairns or FNQ kitchen cost (row 6) | No Cairns source; the national figures disagree too much to present |
+| Any Cairns or FNQ kitchen cost (row 6) | No Cairns source; the national figures disagree too much to present. Searched again 15 December 2026 (QBCC, qld.gov.au, ABS, HIA, Master Builders): still no kitchen cost source. The only Queensland figure found, a $36,647 average renovation contract for 2020-21 in the Home Warranty Scheme review paper, covers all renovations, not kitchens, and is not used |
 | Any claim that humidity damages wardrobes, or that a wardrobe needs ventilation or a material grade (row 9) | No primary source read yet |
 | Queensland Home Warranty insurance on the wardrobes page (row 4) | The QBCC page names replacing or refitting kitchen fixtures and fittings, not wardrobes, so the claim stays on the kitchens page and About only |
 
@@ -382,7 +383,7 @@ section is filled before any figure is drafted.
 
 Method: not applicable.
 
-Gaps: a Cairns or FNQ kitchen cost source. The only figure in hand, a Sydney
+Gaps: a Cairns or FNQ kitchen cost source (searched again 15 December 2026, none found; see Dropped claims, row 6). The only figure in hand, a Sydney
 benchmark, is not used.
 
 Review date: not applicable until a figure is published.
